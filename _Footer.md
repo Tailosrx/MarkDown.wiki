@@ -9,7 +9,11 @@
 - [Que és Markdown](QueésMarkdown)
 - [Usos](Usos)
 </details>
+
+
 ***
+
+
 <details>
 <summary><b>📖  Sintaxis</b></summary>
 
@@ -19,7 +23,10 @@
 - [Formato de Texto](Formato-de-Texto)
 - [Imagenes](Imagenes)
 </details>
+
+
 ***
+
 
 <details>
 <summary><b>📖 Bloques Avanzados</b></summary>
