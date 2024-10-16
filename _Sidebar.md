@@ -1,14 +1,14 @@
 # 📚 Manual de Markdown
 
 <details>
-<summary><b>🏠 Introduccion</b></summary>
+<summary><h2>🏠 Introduccion</h2></summary>
 
 - [Que és Markdown](QueésMarkdown)
 - [Usos](Usos)
 </details>
 
 <details>
-<summary><b>📖  Sintaxis</b></summary>
+<summary><h2>📖  Sintaxis</h2></summary>
 
 - [Titulos](Titulos)
 - [Encabezados](Encabezados)
@@ -19,7 +19,7 @@
 
 
 <details>
-<summary><b>📖 Bloques Avanzados</b></summary>
+<summary><h2>📖 Bloques Avanzados</h2></summary>
 
 - [Links](Links)
 - [Insertar Código](Insertar-Código)
