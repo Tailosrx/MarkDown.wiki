@@ -3,7 +3,7 @@
 <details>
 <summary><h2>🏠 Introduccion</h2></summary>
 
-- [Que és Markdown](QueésMarkdown)
+- [Que és Markdown](Que-és-Markdown)
 - [Usos](Usos)
 </details>
 
