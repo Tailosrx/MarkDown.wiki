@@ -3,7 +3,7 @@
 
 **Este manual contiene lo siguiente:**
 
-1. Introduccion
+1. Introducción
     * ◆Que és Markdown
     * ◆Usos
 
