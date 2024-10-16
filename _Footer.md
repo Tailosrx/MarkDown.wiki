@@ -1,4 +1,7 @@
-# 📚 Manual de Markdown
+# 📔Manual de Markdown
+## Espero que te sea de utilidad
+
+***
 
 <details>
 <summary><b>🏠 Introduccion</b></summary>
@@ -38,3 +41,4 @@
 
 
 
+ 
