@@ -1,7 +1,7 @@
 # 📔Manual de Markdown
 ## Espero que te sea de utilidad
 
-***
+
 
 <details>
 <summary><b>🏠 Introduccion</b></summary>
@@ -9,7 +9,7 @@
 - [Que és Markdown](QueésMarkdown)
 - [Usos](Usos)
 </details>
-
+***
 <details>
 <summary><b>📖  Sintaxis</b></summary>
 
@@ -19,7 +19,7 @@
 - [Formato de Texto](Formato-de-Texto)
 - [Imagenes](Imagenes)
 </details>
-
+***
 
 <details>
 <summary><b>📖 Bloques Avanzados</b></summary>
