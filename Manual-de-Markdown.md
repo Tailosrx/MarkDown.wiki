@@ -1,8 +1,7 @@
-# Manual de Markdown
-### Espero que te sea de utilidad
+**Espero que te sea de utilidad**
 ***
 
-#### Este manual contiene lo siguiente:
+**Este manual contiene lo siguiente:**
 
 1. Introduccion
     * ◆Que és Markdown
