@@ -11,7 +11,6 @@
 <summary><h2>📖  Sintaxis</h2></summary>
 
 - [Titulos](Titulos)
-- [Encabezados](Encabezados)
 - [Listas](Listas)
 - [Formato de Texto](Formato-de-Texto)
 - [Imagenes](Imagenes)
