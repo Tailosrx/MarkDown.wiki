@@ -6,3 +6,10 @@
    ###### H6
 
 ```
+
+Hay una manera alternativa para implementar un estilo de subrayado al H1 y H2
+
+```
+  Alt-H1
+  Alt-H2
+```
