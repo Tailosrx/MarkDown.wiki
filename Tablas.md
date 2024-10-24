@@ -21,7 +21,7 @@ Puedes alinear el texto en las columnas a la izquierda, derecha y al centro con
 
 | Item              | En Stock | Precio|
 | :---------------- | :------: | ----: |
-| Coca-Cola          |   True   | 1.50€ |
+| Coca-Cola         |   True   | 1.50€ |
 | Donnetes          |   Falso  | 1€    |
 
 ```
