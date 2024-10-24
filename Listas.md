@@ -1,28 +1,32 @@
-Para crear listas sigue este ejemplo:
+MarkDown posee varios tipos de listas.
+Comencemos con las listas sin ordenar, podemos usar `-`, `*` o `+` antes de una línea de texto.
+
+
+* Item Desordenado 
+- Item Desordenado
++ Item Desordenado
+
+En caso de que quieras tener una lista ordenada por número sigue el siguiente patrón:
 
 ```
-1. Este es el primer item de la lista
-2. Siguiente item de la lista
-1. No es obligatorio poner el nombre que continua la lista. 
-⋅⋅⋅Aunque es recomendable seguir un orden o patrón.
+1. Item 1
+2. Item 2
+3. Item 3
+```
+1. Item 1
+2. Item 2
+3. Item 3
 
-⋅⋅⋅También puedes crear listas desordenadas con asterisco.
+Puedes también crear una lista de tareas.
+Para ello añade como prefijo un guion junto a un espacio, acompañado de `[]` a cada elemento de la lista.
+Si deseas marcar una de las tareas como completada, usa la letra `x` entre los corchetes.
 
-* Esta es una lista desordenada
-
-- Este también
-+ Este igual
+De esta manera quedaría.
 
 ```
+- [] Ir al gimnasio
+- [x] Hacer la comida
+```
 
-1. Este es el primer item de la lista
-2. Siguiente item de la lista
-1. No es obligatorio poner el nombre que continua la lista. 
-⋅⋅⋅Aunque es recomendable seguir un orden o patrón.
-
-⋅⋅⋅También puedes crear listas desordenadas con asterisco.
-
-* Esta es una lista desordenada
-
-- Este también
-+ Este igual
+- [ ] Ir al gimnasio
+- [x] Hacer la comida
