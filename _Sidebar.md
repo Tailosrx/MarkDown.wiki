@@ -23,7 +23,6 @@
 - [Links](Links)
 - [Insertar Código](Insertar-Código)
 - [Tablas](Tablas)
-- [Inline HTML](Inline-HTML)
 - [Línea Horizontal](Línea-Horizontal)
 - [Salto-de-Línea](Salto-de-Línea)
 - [Insertar Vídeos](Insertar-Vídeos)
