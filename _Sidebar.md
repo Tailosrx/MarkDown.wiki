@@ -24,7 +24,6 @@
 - [Insertar Código](Insertar-Código)
 - [Tablas](Tablas)
 - [Línea Horizontal](Línea-Horizontal)
-- [Salto-de-Línea](Salto-de-Línea)
 - [Insertar Vídeos](Insertar-Vídeos)
 - [Formulas Matemáticas](Formulas-Matemáticas)
 
