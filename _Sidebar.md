@@ -25,8 +25,6 @@
 - [Tablas](Tablas)
 - [Línea Horizontal](Línea-Horizontal)
 - [Insertar Vídeos](Insertar-Vídeos)
-- [Formulas Matemáticas](Formulas-Matemáticas)
-
 </details>
 
 
